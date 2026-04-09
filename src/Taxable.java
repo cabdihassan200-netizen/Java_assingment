@@ -1,0 +1,3 @@
+interface Taxable {
+    double calculateTax();
+}
